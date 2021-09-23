@@ -1,1 +1,0 @@
-![](https://github.com/JasonHelgi/verksmidja1/blob/main/myndir/jason%20helgi%20simon%20sais%20box.svg)
