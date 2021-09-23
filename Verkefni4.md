@@ -1,6 +1,6 @@
 
-![](myndir/IMG_3371.HEIC)
+![cool](https://github.com/JasonHelgi/verksmidja1/blob/main/myndir/IMG_3371.HEIC)
 
-![](https://github.com/JasonHelgi/verksmidja1/blob/main/myndir/IMG_3372.HEIC)
+![mynd](https://github.com/JasonHelgi/verksmidja1/blob/main/myndir/IMG_3372.HEIC)
 
-![](https://github.com/JasonHelgi/verksmidja1/blob/main/myndir/IMG_3371.HEIC)
+![önnur mynd](https://github.com/JasonHelgi/verksmidja1/blob/main/myndir/IMG_3371.HEIC)
